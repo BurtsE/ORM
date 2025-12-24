@@ -13,7 +13,7 @@
 -  Exceptions - Кастомные ошибки
 -  Repositories — Доступ к данным (Spring Data JPA)
 -  Services — Бизнес-логика приложения (транзакции)
--  Resources — Конфигурация и миграции БД (Liquibase)
+-  Resources — Конфигурация
 
 ## Сборка и запуск с помощью Docker
 
@@ -171,7 +171,7 @@ docker compose up -build
 mvn clean package -DskipTests
 ```
 
-Запуск jar-файл:
+Запуск jar-файла:
 
 ```
 java -jar target/*.jar --spring.profiles.active=dev
